@@ -1,0 +1,73 @@
+# AslAC - by abo9kr | Alerts only, no bans or kicks
+alert-format: "&8[&cAslAC&8] &f{player}{bedrock} &7failed &c{check} &8(&7VL {vl}, ping {ping}&8) &7{info}"
+alert-cooldown-ms: 1000
+console-alerts: true
+vl-decay-seconds: 60
+max-ping: 600
+
+# bedrock: whether the check runs on Bedrock players
+checks:
+  speed:
+    enabled: true
+    bedrock: true
+    max-average: 0.40
+    bedrock-multiplier: 1.35
+    samples: 20
+  fly:
+    enabled: true
+    bedrock: true
+    tolerance: 0.06
+    bedrock-tolerance: 0.15
+    buffer: 5
+  elytra:
+    enabled: true
+    bedrock: true
+    max-speed: 4.2
+    buffer: 8
+    grace-ms: 3000
+    momentum-max-ms: 5000
+  reach:
+    enabled: true
+    bedrock: false
+    tolerance: 0.15
+    buffer: 2
+  hitbox:
+    enabled: true
+    bedrock: false
+    expand: 0.1
+    buffer: 2
+  aim:
+    enabled: true
+    bedrock: false
+    constant-samples: 8
+    lock-degrees: 1.2
+    lock-hits: 12
+    snap-degrees: 50
+    buffer: 3
+  killaura:
+    enabled: true
+    bedrock: false
+    multi-targets: 3
+    multi-window-ms: 400
+    wall-buffer: 2
+  timing:
+    enabled: true
+    bedrock: false
+    samples: 15
+    max-deviation-ms: 12
+  elytratarget:
+    enabled: true
+    bedrock: false
+    min-speed: 0.8
+    firework-window-ms: 1500
+    turn-degrees: 35
+    lock-degrees: 4
+    buffer: 4
+  bot:
+    enabled: true
+    bedrock: false
+    position: front   # front or behind
+    skin: victim      # victim or random
+    distance: 2.5
+    duration-ticks: 20
+    chance: 1.0
