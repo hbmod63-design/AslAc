@@ -1,0 +1,22 @@
+name: AslAC
+version: 1.0.0
+main: me.abo9kr.aslac.AslAC
+api-version: '1.21'
+author: abo9kr
+description: "Made by abo9kr - An anticheat against TriggerBot, Hitbox, Reach, KillAura, Fly, Speed, AimAssist and ElytraTarget"
+depend: [packetevents]
+softdepend: [floodgate, Geyser-Spigot]
+commands:
+  aslac:
+    description: AslAC commands
+    usage: /aslac <reload|alerts>
+permissions:
+  aslac.alerts:
+    description: Receive alerts
+    default: op
+  aslac.reload:
+    description: Reload the config
+    default: op
+  aslac.bypass:
+    description: Bypass all checks
+    default: false
